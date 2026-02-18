@@ -37,3 +37,53 @@ Built with **React**, **NestJS**, and **Supabase**.
 ---
 
 ## 📂 Project Structure
+
+securetrack-dashboard/
+│
+├── frontend/ # React application
+├── backend/ # NestJS API
+├── README.md
+
+
+---
+
+## 🧠 System Architecture
+
+User → React Frontend → NestJS API → Supabase Database
+
+Authentication Flow:
+1. User logs in via Supabase
+2. JWT issued
+3. Backend validates token
+4. Access granted to protected routes
+
+---
+
+## 🔐 Security Features
+
+- Password hashing using bcrypt
+- JWT-based authentication
+- Secure API validation
+- Login activity tracking
+- Risk score algorithm
+- Role-based authorization
+
+---
+
+## 📊 Future Improvements
+
+- Two-Factor Authentication (2FA)
+- Phishing Simulation Module
+- Breach Detection API Integration
+- Real-time threat alerts
+- Admin analytics panel
+
+---
+
+## ⚙️ Installation Guide
+
+### 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/yourusername/securetrack-dashboard.git
+
