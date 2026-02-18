@@ -23,8 +23,6 @@ Built with **React**, **NestJS**, and **Supabase**.
 ### Frontend
 - React
 - TailwindCSS / MUI
-- Axios
-- Chart.js / Recharts
 
 ### Backend
 - NestJS
